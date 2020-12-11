@@ -35,7 +35,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 *Rename should have been added!*
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](CO452 apps.vpp://diagram/zLkqcm6GAqAABgkG)
+![UML: Use Case Diagram](https://github.com/KateTurton/CO452BlueJ/blob/master/images/App05%20UCD.png)
 
 ### UML: Class Diagram (10 marks)
 #### Visual Paradigm
